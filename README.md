@@ -36,7 +36,7 @@ The second option was designed for organizations that do not want to publicly ex
 ### 3.1. Clone the repository
 
 ```bash
-git clone https://github.com/roggerfquwyo/WyoParking.git
+git clone https://github.com/imam10709526/WyoParking.git
 cd WyoParking
 ```
 
